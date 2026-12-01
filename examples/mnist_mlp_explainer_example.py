@@ -35,7 +35,7 @@ from src.mlp.keras.explainer import (
     deletion_faithfulness,
 )
 
-# --- MNIST MLP model config (matches mnist_mlp_pruning_example.py) ---
+# --- MNIST MLP model config ---
 HIDDEN_UNITS = 64
 BATCH_SIZE = 128
 EPOCHS = 20
