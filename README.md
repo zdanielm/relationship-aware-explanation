@@ -1,6 +1,6 @@
 # RAEX (Relationship-Aware EXplanation)
 
-## Explainability method based on the core idea of [RAEN (Relationship-Aware EliminatioN)](https://github.com/zdanielm/relationship-aware-elimination)
+## Explainability method based on the core idea of [RAEN](https://github.com/zdanielm/relationship-aware-elimination)
 
 > [!NOTE]
 > RAEX is the sister project of RAEN, based on the same methodology, differing in its usage.

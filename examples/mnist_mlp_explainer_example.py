@@ -1,5 +1,5 @@
 """
-Explainability demo on the MNIST MLP from ``mnist_mlp_pruning_example.py``.
+Explainability demo on the MNIST MLP
 
 Same loader, model, and seed as the pruning example.  Trains the MLP once
 with weight tracking (``HiddenWeightTracker``), then:

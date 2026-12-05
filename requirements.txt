@@ -8,3 +8,6 @@ tqdm
 scipy
 lime
 shap
+ucimlrepo
+imbalanced-learn
+huggingface-hub
