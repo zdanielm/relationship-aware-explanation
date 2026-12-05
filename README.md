@@ -11,13 +11,13 @@
 ***Framework Support:***
 ******
 
-- Keras with Tensorflow backend **🚧**
+- Keras with Tensorflow backend **🧪**
 - Keras 3.0, with PyTorch backend support **🚧**
 
 ***Architecture Support:***
 ******
 
- - MLP (K) **🚧**
+ - MLP (K) **🧪**
 
 
 *Legend:*
