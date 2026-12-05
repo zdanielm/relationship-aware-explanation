@@ -166,7 +166,8 @@ def main(seed, epochs, digit, n_images):
     t0 = time.perf_counter()
     explainer = RelationshipExplainer().fit(model, tracker.snapshots)
     raex_global = explainer.feature_importance_
-    print(f"RAEX global fit: {time.perf_counter() - t0:.2f}s")
+    raex_runtime = time.perf_counter() - t0
+    print(f"RAEX global fit: {raex_runtime:.2f}s")
     top = np.argsort(raex_global)[::-1][:10]
     print(
         "Top-10 pixels (row, col, score):",
@@ -193,7 +194,7 @@ def main(seed, epochs, digit, n_images):
     results = {}
 
     raex_digit = explainer.explain_class(digit)
-    results["RAEX"] = {"runtime_s": 0.0, "importance": raex_digit}
+    results["RAEX"] = {"runtime_s": raex_runtime, "importance": raex_digit}
 
     t0 = time.perf_counter()
     lime = lime_digit_importance(model, x_train, sample, digit)
